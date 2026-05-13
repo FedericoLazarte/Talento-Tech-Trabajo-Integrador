@@ -15,7 +15,7 @@ body {
   color: #ededed;
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 header,
@@ -72,9 +72,10 @@ footer .footer-list {
 
 main {
   display: flex;
-  width: 80%;
+  width: 100%;
+  max-width: 120rem;
   margin: auto;
-  padding-bottom: 2rem;
+  padding: 0 2rem 2rem 2rem;
   flex: 1;
   flex-direction: column;
   align-items: center;
@@ -118,7 +119,8 @@ h2 {
 .card {
   background-color: #222222;
   border: 1px solid #2a2a3b;
-  width: 40rem;
+  width: 100%;
+  max-width: 40rem;
   border-radius: 1rem;
   overflow: hidden;
   display: flex;
@@ -208,5 +210,21 @@ h2 {
   header,
   footer {
     flex-direction: column;
+  }
+  .header-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-nav ul li a {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+  .paragraph {
+    font-size: 1.6rem;
+    padding: 1.5rem;
   }
 }
