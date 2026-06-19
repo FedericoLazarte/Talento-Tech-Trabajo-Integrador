@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Retro Card es una tienda especializada en cartas de Arcane Duel Masters, un juego de estrategia inspirado en los clásicos TCG. Ofrecemos cartas únicas para jugadores y coleccionistas apasionados."
+    />
+    <meta name="author" content="Federico Lazarte" />
+    <title>Carrito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="../index.html" class="logo"> RetroCard </a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="../index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="./contact.html">Contacto</a>
+          </li>
+          <li>
+            <a href="./shopping_cart.html">
+              🛒<span id="shopping-cart-counter">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Mis Compras</h1>
+      <section>
+        <div class="card-container" id="shopping-cart-container"></div>
+      </section>
+      <div id="shopping-cart-actions" class="btn-actions-container"></div>
+    </main>
+    <footer>
+      <p>© 2026 Retro Card</p>
+      <nav>
+        <ul class="footer-list">
+          <li>
+            <a href="#">
+              <img src="../img/whatsapp.png" alt="logo de whatsapp" />
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="../img/instagram.png" alt="logo de instagram" />
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="../js/shoppingCart.js" type="module"></script>
+  </body>
+</html>
