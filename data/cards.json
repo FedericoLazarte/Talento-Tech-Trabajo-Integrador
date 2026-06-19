@@ -1,0 +1,44 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "name": "Dracólito Ígnero",
+      "img": "img/dracólito-ígneo.png",
+      "alternativeText": "carta de dracólito ígneo",
+      "description": "Carta de combate de tipo dragón",
+      "price": 500
+    },
+    {
+      "id": 2,
+      "name": "Barrera Dimensional",
+      "img": "img/barrera-dimensional.png",
+      "alternativeText": "carta de barrera dimensional",
+      "description": "Carta de tipo trampa",
+      "price": 200
+    },
+    {
+      "id": 3,
+      "name": "Caballero del Vacío",
+      "img": "img/caballero-del-vacío.png",
+      "alternativeText": "carta de cabellero del vacío",
+      "description": "Carta de combate de tipo guerrero",
+      "price": 400
+    },
+    {
+      "id": 4,
+      "name": "Guardián del Cristal",
+      "img": "img/guardián-del-cristal.png",
+      "alternativeText": "carta de guardián del crista",
+      "description": "Carta de combate de tipo roca",
+      "price": 150
+    },
+    {
+      "id": 5,
+      "name": "Necromante Sombrío",
+      "img": "img/necromante-sombrío.png",
+      "alternativeText": "carta de necromante sombrío",
+      "description": "Carta de combate de tipo conjurador",
+      "price": 350
+    }
+  ]
+}

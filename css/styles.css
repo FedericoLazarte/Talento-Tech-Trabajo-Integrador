@@ -206,6 +206,30 @@ h2 {
   border-color: #4a4a6a;
 }
 
+.btn-actions-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.empty-shopping-cart-message {
+  font-family: "Press Start 2P", system-ui;
+
+  margin-top: 3rem;
+}
+
+.checkout-item {
+  flex-direction: row !important;
+  padding: 1.5rem !important;
+  max-width: 100% !important;
+}
+
+.checkout-item img {
+  width: 80px;
+  height: auto;
+}
+
 @media (max-width: 700px) {
   header,
   footer {
